@@ -1,3 +1,4 @@
+
 name: Build AI Coder APK
 
 on:
@@ -13,9 +14,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-        
+
       - name: Extract project
-  run: unzip -o AI-Coder-Full-Update.zip -d .
+        run: unzip -o AI-Coder-Full-Update.zip -d .
 
       - name: Setup Java
         uses: actions/setup-java@v4
@@ -34,3 +35,4 @@ jobs:
         with:
           name: AI-Coder-APK
           path: app/build/outputs/apk/debug/app-debug.apk
+          
